@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    font-family: "Helvetica", sans-serif;
+  }
+  h1 {
+    color: grey;
+    font-family: "Times New Roman", serif;
+  }
+  h2 {
+    font-family: "Times New Roman", serif;
+  }
+  h3 {
+    font-style: italic;
+  }
+  a {
+    color: slateblue;
+  }
+nav ul{
+    background-color: sandybrown;
+    border-style: solid;
+    padding: 10px;
+}
+nav ul li{
+    display: inline;
+    margin-right:10px ;
+    margin-left: 10px;
+    color: papayawhip;
+}

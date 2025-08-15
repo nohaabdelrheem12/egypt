@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+
+}
+h1{
+    color: orange;
+}
+nav ul{
+    padding: 10px;
+    background-color: sandybrown;
+    border-style: solid;
+    color: seashell;
+    border-width: 2px;
+}
+nav ul li{
+    display: inline;
+    margin-left: 10px;
+    margin-right: 10px;
+}
